@@ -24,7 +24,7 @@ strict, dual export for OpenCode 1.18 and 2.x.
   (see `CONTRIBUTING.md` for the full flow).
 - One topic per branch, cut from `main`: `feat|fix|chore|docs|test/<scope>`.
 - One session = one worktree:
-  `git worktree add ~/projets/wt/<repo>/<topic> -b <topic>`.
+  `git worktree add ~/projets/logout/opencode-watt/wt/<topic> -b <topic>`.
   The main clone stays on `main` and is never mutated by working sessions.
 - TDD is mandatory: failing test first, minimal implementation, regression
   test for bug fixes before the fix.
