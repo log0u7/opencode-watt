@@ -46,6 +46,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "verify": "pnpm run check && pnpm run typecheck && pnpm run typecheck:tests && pnpm run test:coverage && pnpm run smoke:dist",
+    "dev": "pnpm run verify",
     "prepare": "lefthook install"
   },
   "packageManager": "pnpm@11.0.0",
